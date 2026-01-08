@@ -1,0 +1,9 @@
+{
+  "name": "koreader-dev",
+  "version": "0.1.0",
+  "description": "Development toolkit for KOReader plugin development with Lua guidance, linting, and automation",
+  "author": {
+    "name": "Uttam Kumar"
+  },
+  "keywords": ["koreader", "lua", "e-reader", "plugin-development"]
+}
